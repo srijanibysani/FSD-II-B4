@@ -31,10 +31,6 @@ nav a {
     font-weight: bold;
 }
 
-nav a:hover {
-    color: yellow;
-}
-
 section {
     width: 80%;
     margin: 20px auto;
